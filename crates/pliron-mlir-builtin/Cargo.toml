@@ -14,8 +14,9 @@ categories = ["compilers", "data-structures"]
 
 [dependencies]
 pliron = { version = "0.20", default-features = false }
+pliron-common-dialects = { git = "https://github.com/pliron-org/pliron-common-dialects", rev = "096358a8ca76a224074809f7d3a9563ba99fd900" }
 thiserror = "2"
-pliron-mlir-interop = { version = "0.1.0", optional = true }
+pliron-mlir-interop = { workspace = true, optional = true }
 
 [features]
 default = []

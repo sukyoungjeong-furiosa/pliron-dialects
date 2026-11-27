@@ -24,6 +24,7 @@ use pliron::{
     r#type::TypeHandle,
 };
 use pliron::{location::Location, verify_err};
+pub use pliron_common_dialects::index::types::IndexType;
 use std::fmt;
 
 /// Primitive element types used by tensor values.
@@ -546,16 +547,6 @@ impl ElementType {
         }
     }
 }
-#[pliron_type(
-    name = "stablehlo.index",
-    format,
-    generate_get = true,
-    verifier = "succ"
-)]
-#[derive(Debug, Clone, PartialEq, Eq, Hash)]
-/// Marker type for MLIR's target-dependent `index` element.
-pub struct IndexType;
-
 #[pliron_type(
     name = "stablehlo.tensor",
     format = "`<` `[` vec($dimensions, CharSpace(`,`)) `]` `,` $element `,` $encoding `>`"

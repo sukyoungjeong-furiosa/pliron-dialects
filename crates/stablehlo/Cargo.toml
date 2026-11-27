@@ -21,7 +21,7 @@ path = "src/lib.rs"
 [dependencies]
 pliron = { version = "0.20", default-features = false }
 pliron-mlir-builtin = { version = "0.1.0", path = "../pliron-mlir-builtin" }
-pliron-mlir-interop = { version = "0.1.0", optional = true }
+pliron-mlir-interop = { workspace = true, optional = true }
 rustc_apfloat = { version = "0.2.3", optional = true }
 thiserror = "2"
 

@@ -16,7 +16,7 @@ categories = ["compilers", "data-structures"]
 pliron = { version = "0.20", default-features = false }
 pliron-arith = { version = "0.1.0", path = "../pliron-arith" }
 thiserror = "2"
-pliron-mlir-interop = { version = "0.1.0", optional = true }
+pliron-mlir-interop = { workspace = true, optional = true }
 
 [features]
 default = []

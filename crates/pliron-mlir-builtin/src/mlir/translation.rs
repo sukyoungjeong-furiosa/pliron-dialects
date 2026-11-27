@@ -21,7 +21,6 @@ macro_rules! types {
 }
 
 types!(
-    IndexType,
     FloatType,
     ComplexType,
     TensorType,
